@@ -37,15 +37,15 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @thangdktd
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Duyệt bảng xếp loại rủi ro 11 hệ thống AI trong `capstone/khung-ai/xep-loai-rui-ro.csv`, đối chiếu bậc EU và mức Việt Nam của từng dòng với ma trận Lab 8.
+- Điều học được: Owner tuân thủ phải là chức danh nghiệp vụ. Trợ lý lập trình không giao cho Giám đốc Công nghệ, vì IT chỉ là bên vận hành kỹ thuật.
 
 ### @VOX304
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách mục "Tuân thủ pháp luật về AI" của Charter và ghép các mục Ngày 2–7 từ fork các ngày trước.
+- Điều học được: Hạn nghĩa vụ phụ thuộc luật và bậc. Điều 50 về minh bạch đã áp dụng từ 2/8/2026, còn hệ thống thuộc Phụ lục III có tới 2/12/2027.
 
 ### @vinhnk2753-blip
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Đối chiếu căn cứ trong ma trận, hai ca biên và bảng xếp loại; lập danh sách sáu căn cứ do trợ lý AI đưa ra mà hai bản tóm tắt luật không có, để kiểm với văn bản gốc.
+- Điều học được: Bản tóm tắt luật chỉ nêu ví dụ, nên một kết luận như "dự báo nhu cầu không thuộc danh mục QĐ 33/2026" vẫn là suy luận cho tới khi đọc đủ danh mục gốc.
