@@ -21,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | @dpduc313 | @thangdktd | @VOX304 |
+| Chu trình 2 · Luật AI Việt Nam | @VOX304 | @vinhnk2753-blip | @dpduc313 |
+| Chu trình 3 · NIST AI RMF | @thangdktd | @VOX304 | @vinhnk2753-blip |
+| Lab 8 | @dpduc313 | @vinhnk2753-blip | @thangdktd |
 
 ## INDIVIDUAL
 
