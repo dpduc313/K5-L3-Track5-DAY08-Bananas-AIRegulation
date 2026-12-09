@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | dpduc313 | | | Ba chu trình, ma trận nghĩa vụ, hai ca biên, ghi chép Lab 8, demo; dựng danh mục và bảng xếp loại capstone |
-| 2 | thangdktd | | | Duyệt bảng xếp loại rủi ro `capstone/khung-ai/xep-loai-rui-ro.csv` |
+| 2 | thangdktd |Nguyễn Hồng Thắng |2A202603829 | Duyệt bảng xếp loại rủi ro `capstone/khung-ai/xep-loai-rui-ro.csv` |
 | 3 | VOX304 | | | Mục "Tuân thủ pháp luật về AI" và các mục chép lại của Charter |
 | 4 | vinhnk2753-blip | | | Đối chiếu căn cứ trong ma trận, ca biên và bảng xếp loại với văn bản gốc |
 
