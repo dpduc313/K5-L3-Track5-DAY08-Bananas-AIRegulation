@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Tên nhóm:** Bananas
+- **Lớp:** K5 · L3A
+- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi:** Chưa được phân
 
 ## Thành viên
 
@@ -10,8 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | dpduc313 | | | Ba chu trình, ma trận nghĩa vụ, hai ca biên, ghi chép Lab 8, demo; dựng danh mục và bảng xếp loại capstone |
+| 2 | thangdktd | | | Duyệt bảng xếp loại rủi ro `capstone/khung-ai/xep-loai-rui-ro.csv` |
+| 3 | VOX304 | | | Mục "Tuân thủ pháp luật về AI" và các mục chép lại của Charter |
+| 4 | vinhnk2753-blip | | | Đối chiếu căn cứ trong ma trận, ca biên và bảng xếp loại với văn bản gốc |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -28,7 +30,22 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @dpduc313
+
+- Việc đã làm:
+- Điều học được:
+
+### @thangdktd
+
+- Việc đã làm:
+- Điều học được:
+
+### @VOX304
+
+- Việc đã làm:
+- Điều học được:
+
+### @vinhnk2753-blip
 
 - Việc đã làm:
 - Điều học được:

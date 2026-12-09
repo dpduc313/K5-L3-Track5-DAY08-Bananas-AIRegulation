@@ -15,4 +15,12 @@
 
 ## Nguồn gợi ý AI
 - Claude Code (Claude Sonnet 5.5) gợi ý bậc, mức, căn cứ, nghĩa vụ cho E1–E6, S1–S3, N1–N8, U01–U10 và nháp hai ca biên; nhóm duyệt.
-- Căn cứ đối chiếu với `du-lieu/eu-ai-act-tom-tat.md`, `du-lieu/luat-ai-vn-tom-tat.md` và `du-lieu/nghia-vu.csv`; chưa đối chiếu văn bản gốc.
+- Claude Code (Claude Opus 5.5) phản biện U02, U04, U06, U08, U09, U10, S3; nhóm duyệt các sửa đổi: thêm `VN-MB` cho U08, U09; đổi câu hỏi Pháp chế của U06; thêm giả định vai cho U08.
+- Căn cứ đối chiếu với `du-lieu/eu-ai-act-tom-tat.md`, `du-lieu/luat-ai-vn-tom-tat.md` và `du-lieu/nghia-vu.csv`.
+- Các ý AI đưa ra nhưng không có trong hai bản tóm tắt, `vinhnk2753-blip` đang đối chiếu với văn bản gốc:
+  - Tên điểm 4 Phụ lục III có gồm "tiếp cận việc tự kinh doanh", và điểm 4(b) dùng cụm "quan hệ liên quan tới công việc" (U02, U06).
+  - Chỉ thị (EU) 2024/2831 về lao động qua nền tảng có giả định tài xế nền tảng là người lao động (U02).
+  - Định nghĩa deepfake ở Điều 3(60) có áp dụng cho một người không có thật (U10).
+  - Phụ lục III điểm 2 chỉ gồm thành phần an toàn trong quản lý giao thông đường bộ (S3).
+  - Danh mục đầy đủ 31 hệ thống giao thông của QĐ 33/2026 có điều xe của doanh nghiệp vận tải không (S3).
+  - Hệ thống mức cao ở Việt Nam có phải làm nghĩa vụ minh bạch Điều 11 không (U08, U09; bản tóm tắt nói có, `nghia-vu.csv` chỉ gắn `VN-MB` cho mức trung bình).
