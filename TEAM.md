@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | dpduc313 | | | Ba chu trình, ma trận nghĩa vụ, hai ca biên, ghi chép Lab 8, demo; dựng danh mục và bảng xếp loại capstone |
-| 2 | thangdktd |Nguyễn Hồng Thắng |2A202603829 | Duyệt bảng xếp loại rủi ro `capstone/khung-ai/xep-loai-rui-ro.csv` |
-| 3 | VOX304 | | | Mục "Tuân thủ pháp luật về AI" và các mục chép lại của Charter |
+| 1 | dpduc313 | Đậu Phúc Đức | 2A202603580 | Ba chu trình, ma trận nghĩa vụ, hai ca biên, ghi chép Lab 8, demo; dựng danh mục và bảng xếp loại capstone |
+| 2 | thangdktd | Nguyễn Hồng Thắng | 2A202603829 | Duyệt bảng xếp loại rủi ro `capstone/khung-ai/xep-loai-rui-ro.csv` |
+| 3 | VOX304 | Võ Công Minh | 2A202603520 | Mục "Tuân thủ pháp luật về AI" và các mục chép lại của Charter |
 | 4 | vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Đối chiếu căn cứ trong ma trận, ca biên và bảng xếp loại với văn bản gốc |
 
 ## Vai trong ba chu trình và Lab 8
@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @vinhnk2753-blip
 
-- Việc đã làm: Đối chiếu căn cứ trong ma trận, hai ca biên và bảng xếp loại; lập danh sách sáu căn cứ do trợ lý AI đưa ra mà hai bản tóm tắt luật không có, để kiểm với văn bản gốc.
+- Việc đã làm: Đối chiếu căn cứ trong ma trận, hai ca biên và bảng xếp loại; duyệt kết quả đối chiếu sáu căn cứ do trợ lý AI đưa ra mà hai bản tóm tắt luật không có, với văn bản gốc (ghi ở `ngay-08/lab-8.md`).
 - Điều học được: Bản tóm tắt luật chỉ nêu ví dụ, nên một kết luận như "dự báo nhu cầu không thuộc danh mục QĐ 33/2026" vẫn là suy luận cho tới khi đọc đủ danh mục gốc.

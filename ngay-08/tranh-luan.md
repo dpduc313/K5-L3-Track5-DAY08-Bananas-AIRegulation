@@ -5,7 +5,7 @@
 
 ## U02 · SafeScore: có phải rủi ro cao theo EU AI Act không?
 
-**Lập luận xếp rủi ro cao:** Phụ lục III điểm 4(b) gồm giám sát và đánh giá hiệu suất, hành vi của người lao động. SafeScore chấm hành vi lái xe của từng tài xế, điểm thấp làm giảm thưởng và có thể dẫn tới tạm ngừng tài khoản. Hệ thống lập hồ sơ cá nhân nên không dùng được ngoại lệ Điều 6(3). Nhóm đang đối chiếu thêm với văn bản gốc hai ý chưa có trong bản tóm tắt: tên điểm 4 có thể gồm cả "tiếp cận việc tự kinh doanh", và Chỉ thị (EU) 2024/2831 về lao động qua nền tảng có giả định tài xế nền tảng là người lao động.
+**Lập luận xếp rủi ro cao:** Phụ lục III điểm 4(b) gồm giám sát và đánh giá hiệu suất, hành vi của người lao động. SafeScore chấm hành vi lái xe của từng tài xế, điểm thấp làm giảm thưởng và có thể dẫn tới tạm ngừng tài khoản. Hệ thống lập hồ sơ cá nhân nên không dùng được ngoại lệ Điều 6(3). Văn bản gốc củng cố lập luận này. Tên điểm 4 gồm cả "tiếp cận việc tự kinh doanh", và điểm 4(b) nói về "quan hệ liên quan tới công việc" chứ không chỉ hợp đồng lao động. Chỉ thị (EU) 2024/2831 còn giả định có quan hệ lao động khi nền tảng kiểm soát và điều hành tài xế. Giảm thưởng và tạm ngừng tài khoản là dấu hiệu của sự kiểm soát đó.
 
 **Lập luận không xếp rủi ro cao:** Điểm 4 nói về việc làm và quản lý người lao động, trong khi tài xế công nghệ có thể là đối tác độc lập chứ không phải người lao động. Mục đích của hệ thống là an toàn giao thông, và quyết định kỷ luật do Phòng Vận hành đưa ra.
 
