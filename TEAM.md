@@ -32,8 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dpduc313
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm ba chu trình và ma trận nghĩa vụ cho 10 hệ thống (vai, bậc EU, mức Việt Nam, nghĩa vụ, quyết định), viết hai ca biên SafeScore và phát hiện gian lận, chép danh mục AI Ngày 7 và thêm FaceCheck thành 11 hệ thống để xếp loại theo hai luật, rồi chạy `python -m labkit --capstone` tới khi không còn lỗi.
+- Điều học được: Cùng một hệ thống có thể lệch hai bậc giữa hai luật. DriverFast là rủi ro cao ở EU vì Phụ lục III xếp theo mục đích (tuyển dụng), nhưng chỉ là rủi ro thấp ở Việt Nam vì Luật 134/2025 xếp mức cao theo danh mục QĐ 33/2026, mà danh mục này chưa có tuyển dụng. Mức thấp ở Việt Nam không có nghĩa là hệ thống ít gây hại.
 
 ### @thangdktd
 
